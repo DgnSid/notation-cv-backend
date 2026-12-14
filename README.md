@@ -35,4 +35,4 @@ npm run dev      # http://localhost:3000
 
 ## Author
 
-**Sid Deguenon**, full stack developer — [GitHub](https://github.com/DgnSid) · [LinkedIn](https://linkedin.com/in/sid-deguenon368561313)
+**Sid DEGUENON**, full stack developer — [GitHub](https://github.com/DgnSid) · [LinkedIn](https://linkedin.com/in/sid-deguenon368561313)
